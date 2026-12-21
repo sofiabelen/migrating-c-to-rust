@@ -129,7 +129,7 @@ pub extern "C" fn bm_normalize_url() {
 **Note:** `cheadergen` recognizes `export_name`, so it emits `BMNormalizeURL` in
 the C header while the Rust function keeps its idiomatic name.
 
-## Share lint settings across a workspace
+## Sharing lint settings across a workspace
 
 The configuration above applies to one crate. To use it across a workspace, put
 the tables in the root `Cargo.toml` instead. They've been available since Rust
