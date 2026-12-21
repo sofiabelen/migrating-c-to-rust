@@ -77,6 +77,7 @@ stops (output abbreviated):
 Breakpoint 1: where = bm_lldb_gdb`bm_shout at shout.c:7
 (lldb) run
 Process 51234 stopped
+(lldb) bt
 * thread #1, stop reason = breakpoint 1.1
   * frame #0: bm_lldb_gdb`bm_shout at shout.c:7
     frame #1: bm_lldb_gdb`bm_lldb_gdb::shout at lib.rs:17
