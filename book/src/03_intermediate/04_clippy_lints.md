@@ -26,8 +26,8 @@ about the non-FFI-safe types back in
 `improper_ctypes` checks the functions you declare in an `extern` block.
 `improper_ctypes_definitions` checks the functions you define with `extern "C"`.
 Both warn when a signature uses a type that isn't FFI-safe, such as `Vec` or
-`String`. They can't tell whether an FFI-safe type matches what C expects, so a
-`usize` where C has a `uint32_t` still passes.
+`String`. They can't tell, however, whether an FFI-safe type matches what C
+expects, so a `usize` where C has a `uint32_t` still passes.
 
 `clippy::not_unsafe_ptr_arg_deref` is a correctness lint, so Clippy already
 marks it as deny rather than warn.[^1] It fires when a public safe function
